@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Guan Cheng
 
-<!--
-**gohguancheng/gohguancheng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer based in Singapore. Recovering overthinker. I currently work at GovTech,
+where I build and maintain booking infrastructure that serves 1.5M+
+transactions across 50+ government agencies.
 
-Here are some ideas to get you started:
+I care about building systems that are reliable, maintainable, and
+easy for the next engineer to reason about. I came to software from
+a project management background in real estate development — so I
+tend to (over)think about the full picture: technical decisions, delivery
+constraints, and the people on both sides of the system.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:**
+- Backend: Node.js, Express, GraphQL, PostgreSQL, REST APIs
+- Frontend: React, Next.js, Vue, Nuxt.js
+- Infrastructure: AWS (Lambda, ECS, RDS, S3), Docker, CI/CD
+- AWS Certified Solutions Architect – Associate
+
+📧 [gohguancheng01@gmail.com](mailto:gohguancheng01@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/gohguancheng)
