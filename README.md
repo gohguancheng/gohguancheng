@@ -1,6 +1,6 @@
 ## Hi, I'm Guan Cheng
 
-Full-stack engineer based in Singapore. Recovering overthinker. I currently work at GovTech,
+Full-stack engineer based in Singapore. I currently work at GovTech,
 where I build and maintain booking infrastructure that serves 1.5M+
 transactions across 50+ government agencies.
 
